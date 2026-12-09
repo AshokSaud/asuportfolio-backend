@@ -13,7 +13,7 @@ import cors from 'cors'
 
 const app = express()
 app.use(cors({
-    origin: "https://portfolio-asu.vercel.app/"
+    origin: "https://portfolio-asu.vercel.app"
 }))
 
 
